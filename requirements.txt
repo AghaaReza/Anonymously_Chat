@@ -1,0 +1,9 @@
+#pip install python-telegram-bot==21.6 aiosqlite
+
+python-telegram-bot==21.6
+aiosqlite
+python-dotenv
+
+#$env:TELEGRAM_BOT_TOKEN="8521415440:AAGto_xh0sGoBJg9N5-FXiNzBBqYre9W9hk"
+#$env:BOT_USERNAME="Mask_talkbot"
+#python bot.py
